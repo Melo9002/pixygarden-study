@@ -1,0 +1,17 @@
+# Game files and tools: local only, never commit
+game/
+tools/
+clips/
+*.bin
+*.cue
+*.iso
+
+# Save states hold a snapshot of console RAM (game code included): keep local
+states/*.sav
+states/*.state
+states/*.ss*
+
+# Assistant instructions: local only
+CLAUDE.md
+AGENTS.md
+.claude/
