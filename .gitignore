@@ -6,6 +6,9 @@ clips/
 *.cue
 *.iso
 
+# Kenney packs for the future Godot repo: parked here, not part of the study
+assets/
+
 # Save states hold a snapshot of console RAM (game code included): keep local
 states/*.sav
 states/*.state
