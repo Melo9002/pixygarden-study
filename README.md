@@ -10,20 +10,20 @@
 ```
 
 This is a study of **Pixygarden** (PS1, 1999), a quiet garden game where little fairies grow
-from the world you build around them. We watch them, take notes, poke at the numbers and try to
+from the world you build around them. I watch them, take notes, poke at the numbers and try to
 understand *why* the garden feels alive.
 
-What we learn here feeds **Project Garden**, our own original game made in Godot.
+What I learn here feeds **Project Garden**, my own original game made in Godot.
 
-> 🧪 **We study the rules, not the content.**
-> This repo holds our own notes, measurements and scripts only. No art, music, text or game
+> 🧪 **I study the rules, not the content.**
+> This repo holds my own notes, measurements and scripts only. No art, music, text or game
 > files from Pixygarden live here, and none ever will.
 
 ## 🗺️ The plan
 
 The full plan is in [`PLAN.md`](PLAN.md). In short:
 
-| Phase | What we do | Report |
+| Phase | What I do | Report |
 | --- | --- | --- |
 | 1 🎮 | Just play, and write down how it feels | Feel Journal |
 | 2 🧩 | Map every system and how the pieces connect | Systems Map |
@@ -42,8 +42,10 @@ reports/        the seven reports, one per phase
 states/         save-state index (the states themselves stay local)
 scripts/        loggers that read values from memory into CSVs
 data/           one folder per experiment, with the CSVs inside
-ram_map.md      memory addresses we've confirmed
-glossary.md     our own names for the behaviors we see
+ram_map.md      memory addresses I've confirmed
+glossary.md     my own names for the behaviors I see
+garden/         my take on one garden, in Godot 4.7 (placeholder assets only)
+  assets/kenney/  free CC0 packs by Kenney (see CREDITS.md)
 ```
 
 ## 🌼 House rules
