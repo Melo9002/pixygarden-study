@@ -1,7 +1,7 @@
 # Game files and tools: local only, never commit
-game/
-tools/
-clips/
+/game/
+/tools/
+/clips/
 *.bin
 *.cue
 *.iso

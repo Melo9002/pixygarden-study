@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Project Garden Slice"
 config/description="Vertical slice: one garden, four pixie types, placeholder assets."
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://scenes/gardens/riverside.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
